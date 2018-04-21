@@ -5,9 +5,9 @@
 ***
 ### Sprint Backlog
 The tasks included in this sprint were as follows:
-* **Use Case 3 - Submit Requests** - Updated application to include submission by Brand Manager and Requester users.
-* **Use Case 4 – View CPT Request** - Requesters and Brand Manager users are able to view lists of their submitted requests (SubmittedRequestsIndex in CPTRequest controller), and the Marketing Director is able to view a list of requests he needs to review (MarketingDirectorIndex in CPTRequest controller).
-* **Use Case 5 - View CPT Request Details** - Users are now able to view the details of a specific request through the implementation of the Details action within the CPTRequest controller.
+* **Use Case 3 - Submit Requests**: Updated application to include submission by Brand Manager and Requester users.
+* **Use Case 4 – View CPT Request**: - Requesters and Brand Manager users are able to view lists of their submitted requests (SubmittedRequestsIndex in CPTRequest controller), and the Marketing Director is able to view a list of requests he needs to review (MarketingDirectorIndex in CPTRequest controller).
+* **Use Case 5 - View CPT Request Details**: - Users are now able to view the details of a specific request through the implementation of the Details action within the CPTRequest controller.
 ***
 
 ### Sprint Retrospective
