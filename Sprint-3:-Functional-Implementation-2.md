@@ -1,5 +1,5 @@
 ### Sprint Duration
-**Start date** – March 21st, 2018   
+**Start date** – March 22nd, 2018   
 **End date** – April 4th, 2018 
 
 ***
